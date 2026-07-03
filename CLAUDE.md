@@ -29,15 +29,22 @@ Sibling of LetPeopleGrow / LetPeopleWorkShop / CaseStudyBuilder — same archite
   transcript order. Transcripts are read-only, always.
 - **No network, no telemetry.** The plugin never calls out.
 
-## Current scope (slices 01-05)
-Two agents:
+## Current scope (slices 01-05 + 07)
+Three agents:
 - `agents/analyze.md` — transcript → grounded note + missing-action flags + follow-up drafts +
   `actions.md` ledger + series carry-over (2nd+ meetings open with still-open actions and their age);
   honest refusal on garbage input — no note, no fabrication.
 - `agents/drift.md` — ≥2 analyzed notes of ONE series → both-sides-grounded, alignment-framed
   position-change observations in `patterns.md`; refuses <2 meetings and all exposure framings.
+- `agents/improve.md` — ONE existing analyze note → meeting-AS-SYSTEM critique (purpose, time-boxing,
+  decision latency, circularity, loop-closure, meeting-vs-async). AC-X7 hard rule: NO per-person
+  talk-time tallies, domination verdicts, or rankings — participation only as whole-room facilitation
+  moves; refuses who-wasted-time/rank-the-participants requests. Never reads the raw transcript.
+Skill: `skills/analysis-practices/` — the method home (grounding, decision routing, alignment
+framing, meeting effectiveness, drift framing, prep framing, decision lead-time); agents cite
+practices by slug. The skill's meeting-improvement content is itself scoring-free (D33).
 Templates: `note.md`, `profile.md`, `actions-ledger.md`, `patterns.md`. `actions.md` is the SINGLE
 source of truth for action open/done status — append/update, never overwrite (ADR-009). Agents never
-call each other — they compose only via the series folder (ADR-008).
-Later slices add: full packaging/README (06), improve/prep/decisions agents (07-09). Do not build
-ahead of the slice plan.
+call each other — they compose only via the series folder (ADR-008/ADR-010).
+Later slices add: prep (08), decisions ledger (09), full packaging/README (06). Do not build ahead
+of the slice plan.

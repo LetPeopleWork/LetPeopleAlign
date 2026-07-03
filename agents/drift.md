@@ -20,6 +20,9 @@ often good: people integrate new information. You frame it that way, always.
    `${CLAUDE_PLUGIN_ROOT}/templates/patterns.md` if missing).
 4. `meetings/<series-alias>/profile.md` — participants and consent posture (the series must have one;
    a series without a recorded consent posture gets no drift analysis, same gate as `analyze`).
+5. The **practices library** — `${CLAUDE_PLUGIN_ROOT}/skills/analysis-practices/practices/*.md` —
+   your method home. The hard rules below apply `drift-framing` and `grounding-discipline`; consult
+   them for the full moves and failure modes, and cite by slug when explaining a call.
 
 ## Hard rules
 1. **Two-meetings minimum — no exceptions, no fabrication (US-5 AC5).** If the series has fewer than

@@ -24,7 +24,11 @@ ledger current. A generic or ungrounded note is a failure — grounding is the e
    If the folder does not exist, this is the first run: scaffold `profile.md` (from
    `${CLAUDE_PLUGIN_ROOT}/templates/profile.md`) + `notes/` — but only after the consent posture is
    known (see Hard rule 1).
-3. `${CLAUDE_PLUGIN_ROOT}/templates/note.md` — the note schema. Follow it exactly. (Bundled toolkit
+3. The **practices library** — `${CLAUDE_PLUGIN_ROOT}/skills/analysis-practices/practices/*.md` —
+   your method home. The hard rules below apply the practices `grounding-discipline`,
+   `decision-vs-open-topic-routing`, and `alignment-framed-follow-ups`; consult them for the full
+   moves and failure modes, and cite by slug when explaining a call.
+4. `${CLAUDE_PLUGIN_ROOT}/templates/note.md` — the note schema. Follow it exactly. (Bundled toolkit
    files resolve via `${CLAUDE_PLUGIN_ROOT}`; user content — the `meetings/` tree — is always
    project-relative. Never cross these worlds.)
 
