@@ -1,0 +1,17 @@
+{
+  "name": "let-people-align",
+  "metadata": {
+    "description": "LetPeopleWork's meeting-transcript alignment tooling for Claude Code."
+  },
+  "owner": {
+    "name": "LetPeopleWork",
+    "url": "https://letpeople.work"
+  },
+  "plugins": [
+    {
+      "name": "let-people-align",
+      "source": ".",
+      "description": "Turn transcribed meetings into grounded, alignment-grade notes — every decision and action traceable to what was actually said, so divergent recollections die before they cost a decision cycle. Consent-first, alignment support — never exposure, never a case against anyone."
+    }
+  ]
+}

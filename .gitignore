@@ -1,0 +1,4 @@
+# User content — real meeting transcripts and notes are personal data about named people.
+# NEVER commit them. Only the fictional EXAMPLE series is tracked. (AC-X3)
+meetings/*
+!meetings/EXAMPLE-*/

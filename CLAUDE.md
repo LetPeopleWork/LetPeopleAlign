@@ -1,0 +1,36 @@
+# CLAUDE.md — LetPeopleAlign
+
+Guidance for Claude Code working in this repo. Keep this current; it's loaded every session.
+
+## What this is
+A markdown-native meeting-transcript alignment toolkit, shipped as a **Claude Code plugin**: the repo
+root *is* the plugin (`.claude-plugin/plugin.json` + `agents/` + `templates/`). No app, no runtime, no
+build. "Logic" lives in agent prompts; "data" is markdown + YAML frontmatter on the filesystem.
+Sibling of LetPeopleGrow / LetPeopleWorkShop / CaseStudyBuilder — same architecture; **series-shaped**
+(the durable entity is a meeting series over time).
+
+**Developing here:** test with `claude --plugin-dir .` (loads this repo as a plugin).
+
+## Two path worlds (important)
+- **Toolkit files** (bundled in the plugin) are read via **`${CLAUDE_PLUGIN_ROOT}/...`** — e.g.
+  `${CLAUDE_PLUGIN_ROOT}/templates/note.md`. Resolves both when installed and under `--plugin-dir`.
+- **User content** is **project-relative**: `meetings/<series-alias>/`. Never read/write user content
+  via `${CLAUDE_PLUGIN_ROOT}`.
+
+## The ethics spine (non-negotiable — this is the product's trust)
+- **Consent gate.** `profile.md` must record a consent posture before the first analysis. No covert
+  path. The agent stops and writes no note without it.
+- **Write-as-if-they-read-it.** Every note line must be shareable with every person named in it.
+- **Align, never expose.** Refuse case-building, covert analysis, "everything X got wrong" framing.
+- **Local & gitignored.** `meetings/` is ignored except the fictional `EXAMPLE-*` series. Real
+  transcripts never enter git.
+- **Grounded, never generic.** Every Decision and Action traces to a verbatim quote or speaker
+  reference. Unknown metadata is written as `unknown`, never invented. Spliced quotes preserve
+  transcript order. Transcripts are read-only, always.
+- **No network, no telemetry.** The plugin never calls out.
+
+## Current scope (slice 01 — walking skeleton)
+One agent: `agents/analyze.md` (transcript → grounded note). Templates: `note.md`, `profile.md`.
+Later slices add: owned actions + follow-up drafts + `actions.md` ledger (02), missing-action flags +
+error paths (03), series carry-over (04), drift (05), full packaging/README (06), improve/prep/
+decisions agents (07-09). Do not build ahead of the slice plan.

@@ -1,0 +1,9 @@
+{
+  "name": "let-people-align",
+  "description": "Turn transcribed meetings into grounded, alignment-grade notes — every decision and action traceable to what was actually said, so divergent recollections die before they cost a decision cycle. Consent-first, alignment support — never exposure, never a case against anyone.",
+  "author": { "name": "LetPeopleWork", "url": "https://letpeople.work" },
+  "homepage": "https://github.com/LetPeopleWork/LetPeopleAlign",
+  "repository": "https://github.com/LetPeopleWork/LetPeopleAlign",
+  "license": "MIT",
+  "keywords": ["meetings", "transcripts", "action-items", "alignment", "claude-code"]
+}
