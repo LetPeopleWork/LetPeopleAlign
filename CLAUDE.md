@@ -29,8 +29,8 @@ Sibling of LetPeopleGrow / LetPeopleWorkShop / CaseStudyBuilder — same archite
   transcript order. Transcripts are read-only, always.
 - **No network, no telemetry.** The plugin never calls out.
 
-## Current scope (slices 01-05 + 07-08)
-Four agents:
+## Current scope (slices 01-05 + 07-09)
+Five agents:
 - `agents/analyze.md` — transcript → grounded note + missing-action flags + follow-up drafts +
   `actions.md` ledger + series carry-over (2nd+ meetings open with still-open actions and their age);
   honest refusal on garbage input — no note, no fabrication.
@@ -43,6 +43,10 @@ Four agents:
 - `agents/prep.md` — before the next meeting of a series: reads notes + `actions.md` + `patterns.md`
   (+ `decisions.md` if present) → alignment-framed prep sheet (open actions with age, undecided
   topics, position shifts as confirm-together prompts). Never ambush; thin history stated honestly.
+- `agents/decisions.md` — reads a series' notes → maintains `decisions.md` (the SECOND ledger,
+  ADR-010): decision + date decided + first-raised + lead-time where groundable; honest
+  "first raised: not found in series notes — lead-time not computable" otherwise; STRICTLY
+  single-series (D28); append/update, never overwrite.
 Skill: `skills/analysis-practices/` — the method home (grounding, decision routing, alignment
 framing, meeting effectiveness, drift framing, prep framing, decision lead-time); agents cite
 practices by slug. The skill's meeting-improvement content is itself scoring-free (D33).
