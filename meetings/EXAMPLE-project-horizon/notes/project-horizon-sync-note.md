@@ -44,6 +44,21 @@ those items.
   Note: Mark proposed an action — adding a Q3/Q4 delivery-risk appendix to the board deck — but it was
   NOT accepted and is therefore recorded under Open topics, not as an owned action. See Open topics.
 
+## Follow-up drafts
+
+### To Elena — re: Chapter Lead role definitions
+> Hi Elena — following up on the Project Horizon sync. Sarah asked you to "refine the Chapter Lead
+> definitions to address Mark's technical standards", and you'd already mentioned "we've drafted the
+> new 'Chapter Lead' roles to hold that technical standard." Since you didn't get a chance to confirm
+> in the meeting: is this one yours to take, and does anything block you? Happy to help connect you
+> with Mark on the technical-standards side if useful.
+
+### To David and Sarah — re: regional P&L wording
+> Hi both — from the Project Horizon sync: Sarah suggested "David, let's you and I look at the
+> regional P&L wording to make it feel more collaborative," and David, you agreed — "Sounds good,
+> Sarah. Let's look at the wording." Does a time this week still work for the two of you? Flagging it
+> mainly so it doesn't slip before the board deck is finalized.
+
 ## Open topics
 - **Reporting-line change timing: October vs January** — Mark wants to avoid disrupting Q3 deliverables
   and floated January; Sarah pushed back that the board wants structural evidence by end of Q3. Left

@@ -1,4 +1,4 @@
-<!-- Meeting-note schema (walking skeleton, US-1). The analyze agent follows this exactly.
+<!-- Meeting-note schema (US-1/US-2). The analyze agent follows this exactly.
      Grounding location degrades gracefully: (Speaker, [timestamp]) → (Speaker, line N) → (Speaker).
      Unknown frontmatter facts are written as `unknown` — never inferred or invented. -->
 ---
@@ -22,6 +22,13 @@ series: <series-alias>
 - (one bullet per agreed action; owner grounded or `unassigned`, never guessed;
   if the assignee never verbally accepted, append "assigned by X; not confirmed on transcript")
 - If none: "No actions were agreed."
+
+## Follow-up drafts
+<!-- One paste-ready message per OWNED action (none for owner: unassigned). Alignment-first:
+     quotes what the owner themselves said; no gotcha tone; written as if the owner reads it.
+     Text only — the plugin never sends anything; the human copies, edits, sends, or drops. -->
+### To <Name> — re: <action>
+> <the draft message, quoting the owner's own words>
 
 ## Open topics
 - <topic discussed but not decided/owned> — <one line on where it was left>, grounding (<Speaker>, <location>)
