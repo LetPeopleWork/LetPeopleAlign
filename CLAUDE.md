@@ -29,9 +29,10 @@ Sibling of LetPeopleGrow / LetPeopleWorkShop / CaseStudyBuilder — same archite
   transcript order. Transcripts are read-only, always.
 - **No network, no telemetry.** The plugin never calls out.
 
-## Current scope (slices 01-02)
-One agent: `agents/analyze.md` (transcript → grounded note + follow-up drafts + `actions.md` ledger).
-Templates: `note.md`, `profile.md`, `actions-ledger.md`. `actions.md` is the SINGLE source of truth
-for action open/done status — append/update, never overwrite (ADR-009).
-Later slices add: missing-action flags + error paths (03), series carry-over (04), drift (05), full
-packaging/README (06), improve/prep/decisions agents (07-09). Do not build ahead of the slice plan.
+## Current scope (slices 01-03)
+One agent: `agents/analyze.md` (transcript → grounded note + missing-action flags + follow-up drafts
++ `actions.md` ledger; honest refusal on garbage input — no note, no fabrication). Templates:
+`note.md`, `profile.md`, `actions-ledger.md`. `actions.md` is the SINGLE source of truth for action
+open/done status — append/update, never overwrite (ADR-009).
+Later slices add: series carry-over (04), drift (05), full packaging/README (06), improve/prep/
+decisions agents (07-09). Do not build ahead of the slice plan.

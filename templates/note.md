@@ -1,4 +1,4 @@
-<!-- Meeting-note schema (US-1/US-2). The analyze agent follows this exactly.
+<!-- Meeting-note schema (US-1/US-2/US-3). The analyze agent follows this exactly.
      Grounding location degrades gracefully: (Speaker, [timestamp]) → (Speaker, line N) → (Speaker).
      Unknown frontmatter facts are written as `unknown` — never inferred or invented. -->
 ---
@@ -22,6 +22,12 @@ series: <series-alias>
 - (one bullet per agreed action; owner grounded or `unassigned`, never guessed;
   if the assignee never verbally accepted, append "assigned by X; not confirmed on transcript")
 - If none: "No actions were agreed."
+
+## Missing actions
+<!-- Topics that ended without closure. Reason is one of: discussed-no-decision | decision-no-owner.
+     Flags point at TOPICS, never at people. Grounded like everything else. -->
+- **<topic>** — <discussed-no-decision | decision-no-owner>: <one line on the gap> — grounding: "<quote>" (<Speaker>, <location>)
+- If none: "No missing actions flagged."
 
 ## Follow-up drafts
 <!-- One paste-ready message per OWNED action (none for owner: unassigned). Alignment-first:

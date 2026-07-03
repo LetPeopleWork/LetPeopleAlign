@@ -44,6 +44,21 @@ those items.
   Note: Mark proposed an action — adding a Q3/Q4 delivery-risk appendix to the board deck — but it was
   NOT accepted and is therefore recorded under Open topics, not as an owned action. See Open topics.
 
+## Missing actions
+- **Cross-team prioritization / decision matrix** — discussed-no-decision: explicitly acknowledged as
+  undefined ("still listed as 'TBD'") and deferred to team self-organization with no owner or date for
+  producing it — grounding: "that decision-making matrix is still listed as 'TBD'" (Mark); "we want
+  the teams to self-organize and figure out those working agreements themselves" (Sarah).
+- **October launch timing despite Mark's Q3-delivery concern** — decision-no-owner: the October
+  timeline was treated as settled for the board deck, but nobody owns resolving the delivery-risk
+  concern that was raised against it — the one proposed mechanism (Mark's risk appendix) was put on
+  hold — grounding: "whether the reporting change happens in October or, say, January" (Mark);
+  "Let's hold on adding risk appendices just yet." (Sarah).
+- **Pilot vs. full-launch framing for the board** — discussed-no-decision: Elena and David proposed a
+  pilot framing, Sarah rejected it, and the meeting moved on without deciding which framing the deck
+  will actually carry next week — grounding: "maybe we launch it as a 'pilot' phase?" (Elena); "If we
+  call it a pilot to the board, it looks like we lack confidence in the strategy." (Sarah).
+
 ## Follow-up drafts
 
 ### To Elena — re: Chapter Lead role definitions
