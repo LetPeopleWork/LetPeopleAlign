@@ -2,7 +2,7 @@
      transcripts/project-horizon-sync.md. All participants are fictional. -->
 ---
 source_transcript: meetings/EXAMPLE-project-horizon/transcripts/project-horizon-sync.md
-meeting_date: unknown
+meeting_date: 2026-06-12
 participants: [Sarah, Mark, Elena, David]
 consent_posture: "Fictional example — all participants are invented characters in a synthetic scenario; no real person's speech is analyzed, so no real consent is required. (per profile.md)"
 series: EXAMPLE-project-horizon

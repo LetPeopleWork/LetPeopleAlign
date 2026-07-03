@@ -8,6 +8,8 @@ looks like on a hard case. Real transcripts are gitignored and never committed (
 
 # Sync — Project Horizon (organizational restructuring)
 
+Recorded: 2026-06-12
+
 Context: A sync meeting regarding "Project Horizon," an upcoming organizational restructuring.
 
 Participants:

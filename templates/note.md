@@ -9,6 +9,13 @@ consent_posture: "<verbatim reference from profile.md — who permitted, when>"
 series: <series-alias>
 ---
 
+## Carried over
+<!-- 2nd+ meetings of a series only — omit entirely on the first meeting. Rendered FROM actions.md
+     (the single source of truth), never re-derived from old notes. Age from real dates only;
+     if a date is unknown, write "(open since unknown)" — never a fabricated day count. -->
+- Carried over from <date>: <owner> — <action> (open, N days)
+- Carried over from <date>: <owner> — <action> — → done this meeting: "<quote>" (<Speaker>, <location>)
+
 ## Summary
 2-4 sentences on what the meeting was actually about and what it produced, grounded — no editorializing.
 
