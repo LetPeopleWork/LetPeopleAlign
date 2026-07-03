@@ -29,7 +29,7 @@ Sibling of LetPeopleGrow / LetPeopleWorkShop / CaseStudyBuilder — same archite
   transcript order. Transcripts are read-only, always.
 - **No network, no telemetry.** The plugin never calls out.
 
-## Current scope (slices 01-05 + 07-09)
+## Current scope (all slices 01-09 built; EXAMPLE-verified, real-transcript dogfoods pending)
 Five agents:
 - `agents/analyze.md` — transcript → grounded note + missing-action flags + follow-up drafts +
   `actions.md` ledger + series carry-over (2nd+ meetings open with still-open actions and their age);
@@ -53,5 +53,7 @@ practices by slug. The skill's meeting-improvement content is itself scoring-fre
 Templates: `note.md`, `profile.md`, `actions-ledger.md`, `patterns.md`. `actions.md` is the SINGLE
 source of truth for action open/done status — append/update, never overwrite (ADR-009). Agents never
 call each other — they compose only via the series folder (ADR-008/ADR-010).
-Later slices add: prep (08), decisions ledger (09), full packaging/README (06). Do not build ahead
-of the slice plan.
+Templates also: `decisions-ledger.md`. Packaging: manifest + marketplace + full README (posture
+before usage) shipped; the committed fictional `EXAMPLE-project-horizon` series demonstrates every
+artifact type. Remaining: founder-only real-transcript dogfoods per slice and the timed non-founder
+install test (K6).
