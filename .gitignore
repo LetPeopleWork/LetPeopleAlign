@@ -2,3 +2,6 @@
 # NEVER commit them. Only the fictional EXAMPLE series is tracked. (AC-X3)
 meetings/*
 !meetings/EXAMPLE-*/
+# nWave config (keep .nwave/config.json trackable)
+.nwave/*
+!.nwave/config.json
